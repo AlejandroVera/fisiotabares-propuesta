@@ -8,38 +8,28 @@
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#fff}
-a{color:#5B2FC0}a:hover{color:#3E1E8C}
-.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
-.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
-.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}
-.nav a{color:#1F1638;text-decoration:none;font-weight:600;font-size:15px}
-@media (max-width:900px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr);gap:28px}.hide-m{display:none !important}.wrap{padding:0 20px}.h1{font-size:46px !important}.h2{font-size:34px !important}.sec{padding:72px 0 !important}}
-</style>
-<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<div style="font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#1F1638;background:#fff">
-
 <header style="position:relative;z-index:2;border-bottom:1px solid #ECE7F6;background:#fff">
 <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px">
-<a href="#inicio" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#1F1638">
+<a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#1F1638">
 <img src="img/logo.png" alt="Logo de FisioTabares" style="width:44px;height:44px;object-fit:contain">
 <span style="font-size:22px;font-weight:500;letter-spacing:-0.01em;color:#8B7FB0">Fisio<b style="font-weight:800;color:#3E1E8C">Tabares</b></span>
 </a>
 <nav class="nav hide-m" style="display:flex;gap:36px">
-<a href="#metodo">Método</a><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a>
+<a href="index.html#metodo">Método</a><a href="servicios.html">Servicios</a><a href="equipo.html">Equipo</a><a href="contacto.html">Contacto</a>
 </nav>
 <div style="display:flex;align-items:center;gap:20px">
 <a class="hide-m" href="tel:+34722422260" style="color:#1F1638;font-weight:700;text-decoration:none;font-size:15px">722 42 22 60</a>
-<a href="#contacto" style="background:#5B2FC0;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:999px">Pide tu valoración</a>
+<a href="contacto.html" style="background:#5B2FC0;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:999px">Pide tu valoración</a>
 </div>
 </div>
+<nav class="nav menu-m wrap" style="gap:22px;padding-bottom:14px;overflow-x:auto">
+<a href="index.html#metodo">Método</a><a href="servicios.html">Servicios</a><a href="equipo.html">Equipo</a><a href="contacto.html">Contacto</a>
+</nav>
 </header>
-
+<main>
 <section id="inicio" style="background:#F6F3FC;overflow:hidden">
 <div class="wrap g2" style="padding-top:72px;padding-bottom:0">
 <div style="padding-bottom:72px">
@@ -47,7 +37,7 @@ a{color:#5B2FC0}a:hover{color:#3E1E8C}
 <h1 class="h1" style="margin:0;font-size:72px;line-height:1.02;letter-spacing:-0.035em;font-weight:800">Fisioterapia que da en la <span class="serif" style="color:#5B2FC0;font-size:1.12em">diana.</span></h1>
 <p style="margin:28px 0 0;font-size:20px;line-height:1.55;color:#4A4063;max-width:520px">Antes de tratar, entendemos qué te pasa. Exploración, razonamiento clínico y ecografía para dejar de disparar al aire y que vuelvas a hacer lo que te mueve.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:36px">
-<a href="#contacto" style="background:#5B2FC0;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:18px 30px;border-radius:999px">Pide tu primera valoración</a>
+<a href="contacto.html" style="background:#5B2FC0;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:18px 30px;border-radius:999px">Pide tu primera valoración</a>
 <a href="https://wa.me/34722422260" style="background:#fff;color:#1F1638;text-decoration:none;font-weight:700;font-size:17px;padding:17px 28px;border-radius:999px;border:1.5px solid #D9D0EE">Escríbenos por WhatsApp</a>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:44px;font-size:15px;font-weight:600;color:#4A4063">
@@ -139,7 +129,7 @@ a{color:#5B2FC0}a:hover{color:#3E1E8C}
 <p style="margin:0 0 14px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5B2FC0">Especialidades</p>
 <h2 class="h2" style="margin:0;font-size:52px;line-height:1.08;letter-spacing:-0.03em;font-weight:800">Qué tratamos</h2>
 </div>
-<a href="#servicios" style="color:#5B2FC0;font-weight:700;font-size:17px;text-decoration:none">Ver todos los servicios →</a>
+<a href="servicios.html" style="color:#5B2FC0;font-weight:700;font-size:17px;text-decoration:none">Ver todos los servicios →</a>
 </div>
 <div class="g3" style="margin-top:48px">
 <div style="background:#fff;border-radius:24px;overflow:hidden"><img src="img/dep.jpg" alt="Lesión deportiva de rodilla" style="width:100%;height:220px;object-fit:cover;display:block"><div style="padding:26px 26px 30px"><h3 style="margin:0 0 8px;font-size:21px;font-weight:800">Lesiones deportivas</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#4A4063">De la fase aguda a la vuelta al rendimiento, con un plan progresivo adaptado a tu nivel.</p></div></div>
@@ -151,20 +141,20 @@ a{color:#5B2FC0}a:hover{color:#3E1E8C}
 </div>
 <p style="margin:44px 0 16px;font-size:15px;font-weight:700;color:#4A4063">Y además</p>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Rehabilitación</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">ATM y bruxismo</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Cefaleas y vértigos</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Radiofrecuencia INDIBA</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Kinesiotaping</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Pilates</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Pediatría</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Geriatría</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Pacientes neurológicos</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Accidentes de tráfico</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Educación y prevención</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Osteopatía</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Nutrición</span>
-<span style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600">Entrenamiento personal</span>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Rehabilitación</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">ATM y bruxismo</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Cefaleas y vértigos</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Radiofrecuencia INDIBA</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Kinesiotaping</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Pilates</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Pediatría</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Geriatría</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Pacientes neurológicos</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Accidentes de tráfico</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Educación y prevención</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Osteopatía</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Nutrición</a>
+<a href="servicios.html" style="background:#fff;border:1px solid #E2DAF2;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:#1F1638;text-decoration:none">Entrenamiento personal</a>
 </div>
 </div>
 </section>
@@ -195,7 +185,7 @@ a{color:#5B2FC0}a:hover{color:#3E1E8C}
 <section id="equipo" class="sec" style="background:#F6F3FC;padding:120px 0">
 <div class="wrap">
 <p style="margin:0 0 14px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#5B2FC0">El equipo</p>
-<h2 class="h2" style="margin:0;font-size:52px;line-height:1.08;letter-spacing:-0.03em;font-weight:800">Quién te va a atender</h2>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px"><h2 class="h2" style="margin:0;font-size:52px;line-height:1.08;letter-spacing:-0.03em;font-weight:800">Quién te va a atender</h2><a href="equipo.html" style="color:#5B2FC0;font-weight:700;font-size:17px;text-decoration:none">Conoce al equipo →</a></div>
 <div class="g3" style="margin-top:48px">
 <div style="background:#fff;border-radius:24px;overflow:hidden"><img src="img/veronica_hero.jpg" alt="Verónica Tabares" style="width:100%;height:340px;object-fit:cover;object-position:top;display:block"><div style="padding:24px 26px 28px"><h3 style="margin:0;font-size:21px;font-weight:800">Verónica Tabares</h3><p style="margin:6px 0 0;font-size:15px;font-weight:700;color:#5B2FC0">Directora técnica · Fisioterapia deportiva</p><p style="margin:10px 0 0;font-size:15px;line-height:1.6;color:#4A4063">Ecografía, EPI, neuromodulación y dolor miofascial.</p><p style="margin:12px 0 0;font-size:13px;color:#6B6283">Colegiada nº 391046</p></div></div>
 <div style="background:#fff;border-radius:24px;overflow:hidden"><img src="img/johana.jpg" alt="Johana Villafruela" style="width:100%;height:340px;object-fit:cover;object-position:top;display:block"><div style="padding:24px 26px 28px"><h3 style="margin:0;font-size:21px;font-weight:800">Johana Villafruela</h3><p style="margin:6px 0 0;font-size:15px;font-weight:700;color:#5B2FC0">Fisioterapeuta · Suelo pélvico</p><p style="margin:10px 0 0;font-size:15px;line-height:1.6;color:#4A4063">Suelo pélvico, pre y posparto, vértigos y mareos, drenaje linfático y osteopatía.</p><p style="margin:12px 0 0;font-size:13px;color:#6B6283">Colegiada nº 39498</p></div></div>
@@ -221,7 +211,7 @@ a{color:#5B2FC0}a:hover{color:#3E1E8C}
 </div></div>
 </div>
 </div>
-<form style="background:#F6F3FC;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:18px">
+<form onsubmit="return false" style="background:#F6F3FC;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:18px">
 <div class="g2" style="gap:16px">
 <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700">Nombre<input type="text" style="font:inherit;font-weight:500;font-size:16px;padding:14px 16px;border:1px solid #D9D0EE;border-radius:12px;background:#fff"></label>
 <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700">Apellidos<input type="text" style="font:inherit;font-weight:500;font-size:16px;padding:14px 16px;border:1px solid #D9D0EE;border-radius:12px;background:#fff"></label>
@@ -231,25 +221,25 @@ a{color:#5B2FC0}a:hover{color:#3E1E8C}
 <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700">Teléfono<input type="tel" style="font:inherit;font-weight:500;font-size:16px;padding:14px 16px;border:1px solid #D9D0EE;border-radius:12px;background:#fff"></label>
 </div>
 <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700">¿Cómo podemos ayudarte?<textarea rows="4" style="font:inherit;font-weight:500;font-size:16px;padding:14px 16px;border:1px solid #D9D0EE;border-radius:12px;background:#fff;resize:vertical"></textarea></label>
-<label style="display:flex;gap:10px;align-items:center;font-size:14px;color:#4A4063"><input type="checkbox" style="width:18px;height:18px">He leído la <a href="#">política de privacidad</a></label>
+<label style="display:flex;gap:10px;align-items:center;font-size:14px;color:#4A4063"><input type="checkbox" style="width:18px;height:18px">He leído y acepto la <a href="privacidad.html">política de privacidad</a></label>
 <button type="button" style="font:inherit;background:#5B2FC0;color:#fff;border:0;font-weight:700;font-size:17px;padding:18px;border-radius:999px;cursor:pointer">Enviar</button>
 </form>
 </div>
 </section>
 
+
+</main>
 <footer style="background:#1F1638;color:#D8D1EA;padding:64px 0 36px">
 <div class="wrap">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;align-items:center">
 <div style="display:flex;align-items:center;gap:14px"><img src="img/logo.png" alt="" style="width:48px;height:48px;object-fit:contain"><div><p style="margin:0;font-size:22px;color:#fff;font-weight:800">FisioTabares</p><p style="margin:2px 0 0;font-size:22px;color:#FFB27F"><span class="serif">Hacia delante, siempre.</span></p></div></div>
-<div style="display:flex;gap:24px;font-size:15px;font-weight:600"><a href="https://www.instagram.com/fisiotabares/" style="color:#fff;text-decoration:none">Instagram</a><a href="https://www.facebook.com/fisiotabarees/" style="color:#fff;text-decoration:none">Facebook</a><a href="https://wa.me/34722422260" style="color:#fff;text-decoration:none">WhatsApp</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;font-size:15px;font-weight:600"><a href="servicios.html" style="color:#fff;text-decoration:none">Servicios</a><a href="equipo.html" style="color:#fff;text-decoration:none">Equipo</a><a href="contacto.html" style="color:#fff;text-decoration:none">Contacto</a><a href="https://www.instagram.com/fisiotabares/" style="color:#fff;text-decoration:none">Instagram</a><a href="https://www.facebook.com/fisiotabarees/" style="color:#fff;text-decoration:none">Facebook</a><a href="https://wa.me/34722422260" style="color:#fff;text-decoration:none">WhatsApp</a></div>
 </div>
 <div style="margin-top:44px;padding-top:24px;border-top:1px solid #3A2E58;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:13px;color:#B3A9CC">
-<span>Centro sanitario nº de registro 06/2024/03982 · San Miguel de Meruelo, Cantabria</span>
-<span style="display:flex;gap:20px"><a href="#" style="color:#B3A9CC">Aviso legal</a><a href="#" style="color:#B3A9CC">Privacidad</a><a href="#" style="color:#B3A9CC">Cookies</a></span>
+<span>Barrio Santa Ana 8, 39192 San Miguel de Meruelo (Cantabria) · Centro sanitario nº de registro 06/2024/03982</span>
+<span style="display:flex;gap:20px"><a href="aviso-legal.html" style="color:#B3A9CC">Aviso legal</a><a href="privacidad.html" style="color:#B3A9CC">Privacidad</a><a href="cookies.html" style="color:#B3A9CC">Cookies</a></span>
 </div>
 </div>
 </footer>
-
-</div>
 </body>
 </html>
