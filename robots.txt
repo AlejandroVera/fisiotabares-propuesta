@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alejandrovera.github.io/fisiotabares-propuesta/sitemap.xml
